@@ -1,0 +1,22 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "corridor-bistrita-river",
+        "name": "Bistrita River corridor",
+        "category": "Linear feature"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [24.4556, 47.1198],
+          [24.4729, 47.1258],
+          [24.4938, 47.1361],
+          [24.5174, 47.1456]
+        ]
+      }
+    }
+  ]
+}

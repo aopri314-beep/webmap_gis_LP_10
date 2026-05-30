@@ -1,0 +1,29 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "poi-central-park",
+        "name": "Central Park",
+        "category": "Public space"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [24.4929, 47.1359]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "poi-train-station",
+        "name": "Bistrita Station",
+        "category": "Transport"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [24.4843, 47.1306]
+      }
+    }
+  ]
+}

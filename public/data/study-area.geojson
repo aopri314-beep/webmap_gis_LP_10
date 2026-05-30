@@ -1,0 +1,26 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "area-city-core",
+        "name": "City core placeholder",
+        "category": "Study area"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [24.4815, 47.1285],
+            [24.5039, 47.1302],
+            [24.5098, 47.1431],
+            [24.4892, 47.1482],
+            [24.4768, 47.1396],
+            [24.4815, 47.1285]
+          ]
+        ]
+      }
+    }
+  ]
+}
